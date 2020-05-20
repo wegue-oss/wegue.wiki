@@ -17,6 +17,18 @@ The following properties can be applied to all map layer types
 | displayInLayerList |   | Boolean value, whether the layer appear in the LayerList  | `"displayInLayerList": true` |
 | attributions     |   | Text or HTML string to be displayed as source attribution in the map  | `"attributions": "<a href='https://www.pdok.nl' target='_blank'>PDOK</a> by Dutch Kadaster",` |
 
+## VECTOR
+
+| Property           | Mandatory | Meaning | Example |
+|--------------------|:---------:|---------|---------|
+| type               | x | Indicator that the layer is a vector layer, always `VECTOR` here  | `"type": "VECTOR"` |
+| url                | x  | The URL to the vector data resource (file) | `"url": "./static/data/2012_Earthquakes_Mag5.kml"` |
+| format             | x | The format of the data linked in `url` (either `KML` or `GeoJSON` ) | `"format": "KML"` |
+| selectable         | x | Boolean value, whether the features of the layer can be selected by click in order to display the attributes in a window | `"selectable": true` |
+| hoverable         | x | Boolean value, whether the features of the layer can be hovered in order to display an attribute (see `hoverAttribute`) in a tooltip  | `"hoverable": true` |
+| style              | x | Object to define a rendering style for the features of the layer  |  |
+
+
 ## WMS
 
 | Property           | Mandatory | Meaning | Example |
