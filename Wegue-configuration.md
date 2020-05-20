@@ -20,7 +20,7 @@ This describes the Wegue application configuration, which is modelled as JSON do
 | mapProjection     |   | Configuration object for CRS / projection used for the map |  |
 | modules           | x | Array of module configuration objects |  |
 | mapLayers         | x | Array of map layer configuration objects | See [mapLayers](https://github.com/meggsimum/wegue/wiki/Map-layer-configuration#maplayers) |
-| projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js | See [projectionDefs](wiki/Wegue-configuration#projectionDefs) |
+| projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js | See [projectionDefs](wiki/Wegue-configuration#projectiondefs) |
 | tileGridDefs      |   | Array of tile grid definition objects | |
 
 ### projectionDefs
