@@ -23,6 +23,19 @@ This describes the Wegue application configuration, which is modelled as JSON do
 | projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js |  |
 | tileGridDefs      |   | Array of tile grid definition objects |  |
 
+### mapLayers
+
+#### WMS
+
+| Property          | Mandatory | Meaning | Example |
+|-------------------|:---------:|---------|---------|
+|       |   |  |  |
+|       |   |  |  |
+|       |   |  |  |
+|       |   |  |  |
+|       |   |  |  |
+|       |   |  |  |
+
 
 ## JSON Schema
 
