@@ -17,6 +17,13 @@ The following properties can be applied to all map layer types
 | displayInLayerList |   | Boolean value, whether the layer appear in the LayerList  | `"displayInLayerList": true` |
 | attributions     |   | Text or HTML string to be displayed as source attribution in the map  | `"attributions": "<a href='https://www.pdok.nl' target='_blank'>PDOK</a> by Dutch Kadaster",` |
 
+
+## OSM
+
+| Property           | Mandatory | Meaning | Example |
+|--------------------|:---------:|---------|---------|
+| type               | x | Indicator that the layer is a OpenStreetMap tile server layer, always `OSM` here  | `"type": "OSM"` |
+
 ## VECTOR
 
 | Property           | Mandatory | Meaning | Example |
