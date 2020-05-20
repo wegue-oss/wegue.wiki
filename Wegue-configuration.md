@@ -18,7 +18,7 @@ This describes the Wegue application configuration, which is modelled as JSON do
 | mapZoom           | x | Initial zoom level of the map | `"mapZoom": 2` |
 | mapCenter         | x | Initial center of the map in map projection | `"mapCenter": [0, 0]` |
 | mapProjection     |   | Configuration object for CRS / projection used for the map | see [mapProjection](https://github.com/meggsimum/wegue/wiki/Wegue-configuration#mapprojection) |
-| modules           | x | Array of module configuration objects |  |
+| modules           | x | Array of module configuration objects | See [modules](https://github.com/meggsimum/wegue/wiki/Module-configuration) |
 | mapLayers         | x | Array of map layer configuration objects | See [mapLayers](https://github.com/meggsimum/wegue/wiki/Map-layer-configuration#maplayers) |
 | projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js | See [projectionDefs](https://github.com/meggsimum/wegue/wiki/Wegue-configuration#projectiondefs) |
 | tileGridDefs      |   | Array of tile grid definition objects | |
