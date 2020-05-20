@@ -20,8 +20,21 @@ This describes the Wegue application configuration, which is modelled as JSON do
 | mapProjection     |   | Configuration object for CRS / projection used for the map |  |
 | modules           | x | Array of module configuration objects |  |
 | mapLayers         | x | Array of map layer configuration objects | See [mapLayers](https://github.com/meggsimum/wegue/wiki/Map-layer-configuration#maplayers) |
-| projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js |  |
-| tileGridDefs      |   | Array of tile grid definition objects |  |
+| projectionDefs    |   | Array of CRS / projection definition objects compatible to proj4js | See [projectionDefs](wiki/Wegue-configuration#projectionDefs) |
+| tileGridDefs      |   | Array of tile grid definition objects | |
+
+### projectionDefs
+
+The property `projectionDefs` is an array holding several proj4j compatible projection definitions in the form
+of a nested array, where the first item is the projection code and the second item is the proj4js definition string. For example:
+
+```json
+[
+    "EPSG:28992",
+    "+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.999908 +x_0=155000 +y_0=463000 +ellps=bessel +units=m +towgs84=565.2369,50.0087,465.658,-0.406857330322398,0.350732676542563,-1.8703473836068,4.0812 +no_defs"
+]
+```
+The projection definition can be found at [epsg.io](http://epsg.io). The definition in the example above would therefore be available at http://epsg.io/28992.
 
 ## JSON Schema
 
