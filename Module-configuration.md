@@ -4,7 +4,7 @@ JSON configuration objects for Wegue modules.
 
 ## General
 
-The `modules` object contains sub-objects, wheras the key is the indetifier for the module and the value is the dedicated module configuration. For example:
+The `modules` object contains sub-objects, whereas the key is the identifier for the module and the value is the dedicated module configuration. For example:
 
 ```json
   "wgu-layerlist": {
@@ -14,7 +14,7 @@ The `modules` object contains sub-objects, wheras the key is the indetifier for 
   }
 ```
 
-The following properties can be applied to all map layer types:
+The following properties can be applied to all map module types:
 
 | Property          | Mandatory | Meaning | Example |
 |-------------------|-----------|---------|---------|
@@ -22,7 +22,7 @@ The following properties can be applied to all map layer types:
 | win               | x | Boolean value to mark if the module has a window as sub component to show addition module UI elements. | `"win": true"` |
 | draggable         |   | Boolean value to enable a window module be draggable over the viewport. Only applies if `win` is set to `true`. **CAUTION: This feature is experimental and not recommended for production usage.** | `"draggable": false` |
 | initPos           | | The initial position for the module window in absolute viewport coordinates. Only applies if `win` is set to `true`. | `"initPos": {"left": 8, "top": 74}` |
-| darkLayout        |  | Boolean value to ensure that your module element (mostla a button) is rendered bright since your basic theme color is dark.  | `"darkLayout": true` |
+| darkLayout        |  | Boolean value to ensure that your module element (mostly a button) is rendered bright since your basic theme color is dark.  | `"darkLayout": true` |
 
 ## GeoCoder
 
@@ -38,7 +38,7 @@ Module identifier: `wgu-geocoder`
 | provider        |  | Key defining which geocoder provider should be used. Could be `osm`, `photon` or `opencage` | `"provider": "osm"` |
 | providerOptions |  | Optional options which are passed to the geocoder provider | `"providerOptions": {"lang": "en-US", "countrycodes": "", "limit": 6}` |
 
-## Help Window
+## HelpWindow
 
 Module identifier: `wgu-helpwin`
 
@@ -56,7 +56,7 @@ Module identifier: `wgu-layerlist`
 
 No additional config options besides the general ones.
 
-## Measure Tool
+## MeasureTool
 
 Module identifier: `wgu-measuretool`
 
