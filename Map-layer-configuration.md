@@ -28,3 +28,11 @@ The following properties can be applied to all map layer types
 | transparent        |   | Boolean value, whether the WMS layer should be queried with a transparent background  | `"transparent": true` |
 | singleTile         |   | Boolean value, whether the WMS layer should be queried in single tile mode | `"singleTile": false` |
 | tileGridRef        |   | Identifier of the tile grid to use for this layer (has to be defined in `tileGridDefs` | `"tileGridRef": "dutch_rd"` |
+
+## XYZ
+
+| Property           | Mandatory | Meaning | Example |
+|--------------------|:---------:|---------|---------|
+| type               | x | Indicator that the layer is a XYZ tiled image layer, always `XYZ` here  | `"type": "XYZ"` |
+| url                | x | The URL of the service providing the image tiles | `"url": "https://geodata.nationaalgeoregister.nl/tiles/service/wmts/brtachtergrondkaart/EPSG:28992/{z}/{x}/{y}.png"` |
+| tileGridRef        |   | Identifier of the tile grid to use for this layer (has to be defined in `tileGridDefs` | `"tileGridRef": "dutch_rd"` |
